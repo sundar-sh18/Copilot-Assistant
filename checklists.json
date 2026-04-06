@@ -1,0 +1,27 @@
+{
+  "pre-flight": {
+    "title": "Pre-Flight Checklist",
+    "items": [
+      "Aircraft Documents: Checked and Onboard.",
+      "Parking Brake: Set.",
+      "Fuel Shutoff Valve: On.",
+      "Avionics Master Switch: Off.",
+      "Master Switch: On.",
+      "Fuel Quantity: Checked.",
+      "Flaps: Set for Takeoff.",
+      "Flight Controls: Free and Correct.",
+      "Flight Instruments: Checked and Set.",
+      "Briefing: Complete."
+    ]
+  },
+  "jettison": {
+    "title": "Fuel Jettison Checklist",
+    "items": [
+      "Jettison Master Switch: Armed.",
+      "Nozzles: Open.",
+      "Monitor Fuel Quantity: Continuous.",
+      "Cease Jettison at Target Fuel Level.",
+      "Jettison Master Switch: Off."
+    ]
+  }
+}

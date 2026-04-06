@@ -1,0 +1,12 @@
+# Core Assistant Libraries
+speechrecognition
+groq
+gtts
+pygame
+keyboard
+
+# PDF Processing and RAG (Vector Database)
+PyMuPDF
+sentence-transformers
+faiss-cpu
+numpy
